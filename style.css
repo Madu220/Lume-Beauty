@@ -427,3 +427,10 @@ footer li {
   margin-top: 5px;
 }
 
+.icon {
+  color: black;
+  padding: 5px 10px;
+  border-radius: 8px;
+}    
+
+
